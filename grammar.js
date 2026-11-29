@@ -634,6 +634,7 @@ module.exports = grammar({
         seq($.var, "=", $.string),
         seq($.var, "=", $.integer),
         seq($.var, "=", $.float),
+        seq($.var, "=", $.bool),
       ),
 
     tuple_type: $ =>

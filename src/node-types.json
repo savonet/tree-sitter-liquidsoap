@@ -1686,6 +1686,10 @@
       "required": true,
       "types": [
         {
+          "type": "bool",
+          "named": true
+        },
+        {
           "type": "float",
           "named": true
         },
